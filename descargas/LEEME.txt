@@ -1,6 +1,7 @@
-Pon aquí las apps de Exportar Salud con estos nombres exactos (la web enlaza a ellos):
+Apps de Salud Exportar para Mac que enlaza la web:
 
-  ExportarSalud-apple-silicon.zip   (renombra "Salud Exportar - Apple Silicon.zip")
-  ExportarSalud-intel.zip           (renombra "Salud Exportar - Intel.zip")
+  SaludExportar-apple-silicon.zip   (= "Salud Exportar - Apple Silicon.zip")
+  SaludExportar-intel.zip           (= "Salud Exportar - Intel.zip")
 
-Cloudflare Pages no admite archivos de más de 25 MB.
+Al compilar una version nueva, sustituye estos dos archivos con esos mismos nombres.
+Cloudflare no admite archivos de mas de 25 MB.
