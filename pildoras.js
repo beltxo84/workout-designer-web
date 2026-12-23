@@ -42,7 +42,7 @@
 
   function show(i) {
     cur = (i + V.length) % V.length;
-    frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + V[cur].id +
+    frame.innerHTML = '<iframe src="https://www.youtube.com/embed/' + V[cur].id +
       '?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="' + title(cur) +
       '" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
     ttl.textContent = title(cur);
