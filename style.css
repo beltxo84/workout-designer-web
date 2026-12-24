@@ -58,3 +58,17 @@ html.pv-on{overflow:hidden}
 .pvo[hidden]{display:none}
 .pvc{max-width:calc((100vh - 300px)*16/9);margin:0 auto}.pvl{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
 .pvl,.pgrid{align-items:start}
+/* Menú fijo arriba */
+header.top{position:sticky;top:0;z-index:100;padding:12px 0;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 0 0 100vmax color-mix(in srgb,var(--bg) 82%,transparent),0 1px 0 100vmax var(--ln);clip-path:inset(0 -100vmax -1px)}
+section,.hero{scroll-margin-top:80px}
+/* Logo + nombre: enlace al inicio */
+header.top a.brand{display:flex;align-items:center;gap:10px;color:var(--tx);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.01em;flex:none}
+a.brand img{width:34px;height:34px;border-radius:9px;box-shadow:0 2px 8px rgba(0,0,0,.18);transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+a.brand:hover img{animation:brandSwim .9s ease-in-out}
+a.brand:hover span{color:var(--ac)}
+a.brand span{transition:color .2s}
+@keyframes brandSwim{0%{transform:rotate(0) scale(1)}20%{transform:rotate(-12deg) scale(1.12)}45%{transform:rotate(10deg) scale(1.12) translateY(-2px)}70%{transform:rotate(-5deg) scale(1.06)}100%{transform:rotate(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){a.brand:hover img{animation:none;transform:scale(1.08)}}
+@media(max-width:720px){header.top{flex-wrap:wrap;gap:8px 14px}header.top nav{gap:6px 14px;margin-inline-start:0}}
+header.top nav{gap:16px;flex-wrap:nowrap}header.top nav a{font-size:14.5px;white-space:nowrap}
+@media(max-width:1000px){header.top{flex-wrap:wrap;gap:6px 14px}header.top nav{margin-inline-start:0;width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}header.top nav::-webkit-scrollbar{display:none}}
