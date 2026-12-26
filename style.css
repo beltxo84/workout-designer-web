@@ -112,3 +112,8 @@ header.top nav{gap:16px;flex-wrap:nowrap}header.top nav a{font-size:14.5px;white
 }
 @media(min-width:1141px){header.top nav{gap:14px}header.top nav a{font-size:14px}.lbtn{padding:5px 11px}}
 @media(min-width:1141px){header.top{width:min(1120px,calc(100vw - 44px));margin-left:calc(50% - min(560px,calc(50vw - 22px)))}}
+/* Botones secundarios (Salud Exportar, manual, versión web): más finos para que destaquen los de la app */
+.btn.sm{padding:8px 16px;font-size:14.5px;font-weight:600;background:transparent;color:var(--ac);border:1.5px solid var(--ac);box-shadow:none}
+.btn.sm:hover{background:var(--ac);color:#fff}
+.btn.sm.sec{color:var(--tx);border-color:var(--ln)}.btn.sm.sec:hover{background:var(--card);border-color:var(--ac);color:var(--ac)}
+.btn:not(.sm):not(.sec){padding:15px 30px;font-size:17px;box-shadow:0 10px 24px color-mix(in srgb,var(--ac) 32%,transparent)}
