@@ -72,3 +72,23 @@ a.brand span{transition:color .2s}
 @media(max-width:720px){header.top{flex-wrap:wrap;gap:8px 14px}header.top nav{gap:6px 14px;margin-inline-start:0}}
 header.top nav{gap:16px;flex-wrap:nowrap}header.top nav a{font-size:14.5px;white-space:nowrap}
 @media(max-width:1000px){header.top{flex-wrap:wrap;gap:6px 14px}header.top nav{margin-inline-start:0;width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}header.top nav::-webkit-scrollbar{display:none}}
+/* Manual */
+.man{display:grid;grid-template-columns:220px 1fr;gap:34px;align-items:center;background:var(--card);border:1px solid var(--ln);border-radius:26px;padding:30px}
+.man img{width:100%;border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.18);transition:transform .25s}.man a:hover img{transform:translateY(-4px) rotate(-1deg)}
+.man h2{margin-top:0}.man ul{color:var(--mu);padding-inline-start:18px}
+@media(max-width:700px){.man{grid-template-columns:1fr;text-align:left}.man img{max-width:200px}}
+/* Menú hamburguesa (móvil y tableta) */
+.mbtn{display:none}
+@media(max-width:1000px){
+ header.top{flex-wrap:nowrap}
+ .mbtn{all:unset;cursor:pointer;margin-inline-start:auto;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--ln)}
+ .mbtn:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+ .mbtn i{position:relative;display:block;width:20px;height:2px;background:var(--tx);border-radius:2px;transition:background .2s}
+ .mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--tx);border-radius:2px;transition:transform .25s}
+ .mbtn i::before{top:-6px}.mbtn i::after{top:6px}
+ header.top.open .mbtn i{background:transparent}header.top.open .mbtn i::before{transform:translateY(6px) rotate(45deg)}header.top.open .mbtn i::after{transform:translateY(-6px) rotate(-45deg)}
+ header.top nav{position:absolute;left:0;right:0;top:100%;width:auto;margin:0;flex-direction:column;align-items:stretch;gap:0;overflow:visible;padding:6px 0 12px;background:var(--bg);border-bottom:1px solid var(--ln);box-shadow:0 18px 30px rgba(0,0,0,.12);display:none}
+ header.top.open nav{display:flex}
+ header.top nav a{font-size:17px;padding:12px 4px;border-bottom:1px solid var(--ln)}header.top nav a:last-child{border-bottom:0}
+}
+@media(max-width:1000px){header.top{margin:0 -22px;padding:10px 22px;box-shadow:0 1px 0 var(--ln);clip-path:none}header.top nav{padding:6px 22px 12px}}
